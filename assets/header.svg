@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326" role="img" aria-label="Simon Xu — NUS Computer Engineering; seeking internships in Singapore">
+<title>Simon Xu — NUS Computer Engineering; seeking internships in Singapore</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111e33"/><stop offset="1" stop-color="#0a111d"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="324" rx="20" fill="url(#bg)" stroke="#2c405a"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M39 49h34" stroke="#f59e63" stroke-width="5" stroke-linecap="round"/>
+<text x="88" y="55" fill="#b4c6df" font-size="16" letter-spacing="2.2">NUS / COMPUTER ENGINEERING</text>
+<text x="40" y="143" fill="#f3f7fd" font-size="72" font-weight="700" letter-spacing="-2">Simon Xu</text>
+<text x="43" y="186" fill="#b4c6df" font-size="24">From inference software to the hardware underneath.</text>
+<rect x="41" y="220" width="200" height="30" rx="15" fill="#153548"/>
+<text x="58" y="240" fill="#79e4dd" font-size="12" font-weight="700" letter-spacing=".8">AI INFRASTRUCTURE</text>
+<rect x="252" y="220" width="206" height="30" rx="15" fill="#20304c"/>
+<text x="268" y="240" fill="#b9ccff" font-size="12" font-weight="700" letter-spacing=".8">PARALLEL COMPUTING</text>
+<rect x="470" y="220" width="216" height="30" rx="15" fill="#352b2b"/>
+<text x="488" y="240" fill="#ffc591" font-size="12" font-weight="700" letter-spacing=".8">HW / SW CO-DESIGN</text>
+<circle cx="49" cy="285" r="4" fill="#79e4dd"/>
+<text x="65" y="291" fill="#d4dfef" font-size="17">Seeking internships in Singapore</text>
+<g transform="translate(891 90)" fill="none" stroke="#304967" stroke-width="2">
+<path d="M-70 27h70m-70 24h70m-70 24h70M126 27h74m-74 24h74m-74 24h74M28-27v27M52-27v27M76-27v27M100-27v27M28 126v27M52 126v27M76 126v27M100 126v27"/>
+<rect width="126" height="126" rx="16" fill="#13233a" stroke="#62cfc9"/>
+<rect x="21" y="21" width="84" height="84" rx="9" stroke="#314e6b"/>
+<path d="M41 45h44M41 62h44M41 79h28" stroke="#7de4dd" stroke-width="4" stroke-linecap="round"/>
+<circle cx="-70" cy="27" r="4" fill="#79e4dd"/><circle cx="200" cy="75" r="4" fill="#f59e63"/>
+</g></g></svg>

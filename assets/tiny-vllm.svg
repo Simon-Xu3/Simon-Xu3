@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="tiny-vllm contributions: merged online-softmax fix and open RoPE consistency fix">
+<title>tiny-vllm contributions: merged online-softmax fix and open RoPE consistency fix</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111e33"/><stop offset="1" stop-color="#0a111d"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#bg)" stroke="#2c405a"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="44" fill="#b9ccff" font-size="13" font-weight="700" letter-spacing="2">OPEN SOURCE / C++ AND CUDA</text>
+<text x="35" y="104" fill="#f3f7fd" font-size="46" font-weight="700">tiny-vllm</text>
+<text x="38" y="144" fill="#b4c6df" font-size="20">Attention kernel correctness · Prefill / decode consistency</text>
+<text x="35" y="222" fill="#b9ccff" font-size="42" font-weight="700">Masked scores. Finite outputs.</text>
+<text x="38" y="259" fill="#aabdd6" font-size="16">Online-softmax fix merged upstream in PR #16</text>
+<path d="M746 35v230" stroke="#2c405a"/>
+<text x="790" y="63" fill="#aabdd6" font-size="13" letter-spacing="1.2">VALIDATION REPORTED IN THE PRS</text>
+<text x="789" y="122" fill="#79e4dd" font-size="35" font-weight="700">5 CUDA test cases</text>
+<text x="790" y="150" fill="#b4c6df" font-size="17">Causal masks, subtrees, fully masked rows</text>
+<text x="789" y="207" fill="#b9ccff" font-size="35" font-weight="700">4 / 4 token matches</text>
+<text x="790" y="237" fill="#b4c6df" font-size="17">Hugging Face comparison in RoPE PR #17</text>
+</g></svg>
